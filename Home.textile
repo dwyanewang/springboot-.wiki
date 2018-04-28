@@ -1,2 +1,1 @@
 
-由于WebMvcConfigurerAdapter在spring boot2.0版本后已过时，现一般采用继承WebMvcConfigurationSupport类来实现其功能
